@@ -71,6 +71,15 @@ footer{flex-direction:column;gap:5px;padding:13px 0 22px}
 .milestone p:not(.milestone-label){margin:0;color:var(--muted)}
 .note{margin:17px auto 0;text-align:center;max-width:none}
 @media(max-width:760px){.tag{white-space:normal;text-align:right}.hero .lead{font-size:16px}.milestone-grid{grid-template-columns:1fr}}
+/* Video-first onboarding: preserves the existing editorial brand and member support flow. */
+.hero{padding:clamp(28px,4vw,48px) 0 clamp(30px,4vw,42px)}
+.hero .copy{max-width:760px}
+.hero h1{font-size:clamp(48px,6.2vw,82px);margin-bottom:23px}
+.welcome-media{max-width:700px;margin:0 auto 24px;aspect-ratio:16/9;overflow:hidden;border-radius:10px;border:1px solid #cba6ad;box-shadow:0 12px 32px #51293c18;background:#f3d0da}
+.welcome-media video{width:100%;height:100%;display:block;object-fit:contain}
+.welcome-media video:focus-visible{outline:3px solid var(--rose);outline-offset:-3px}
+.hero .micro{max-width:520px;margin-top:11px;font-size:14px;line-height:1.5}
+@media(max-width:760px){.hero{padding:27px 0 29px}.hero h1{font-size:clamp(42px,12vw,59px);margin-bottom:18px}.welcome-media{margin-bottom:19px;border-radius:7px}.hero .micro{font-size:13px}.steps p,.milestone p:not(.milestone-label){font-size:15px}}
 </style>
 </head>
 <body>
@@ -92,21 +101,21 @@ footer{flex-direction:column;gap:5px;padding:13px 0 22px}
 <div class="copy">
 <p class="kicker">8 weeks of 1:1 coaching</p>
 <h1 id="welcome">Welcome to <span>Elite.</span></h1>
-<p class="lead">Welcome to Destiny Fit Club Elite. Over the next eight weeks, you’ll work with Destiny on a training plan built around your goals, your schedule, and the equipment you have. As you train, she’ll help you see what’s working and adjust what isn’t.</p>
+<figure class="welcome-media"><video id="welcome-video" controls playsinline preload="metadata" poster="elite-welcome-poster.jpg" aria-label="Welcome to Destiny Fit Club Elite"><source src="elite-welcome.mp4" type="video/mp4"><track kind="captions" src="elite-welcome.vtt" srclang="en" label="English">Your browser does not support embedded video.</video></figure>
 <a id="message-button" class="cta" href="https://whop.com/messages/" target="_blank" rel="noopener noreferrer">Open Whop Messages</a>
-<p class="micro">Destiny will send the first message privately on Whop.</p>
+<p class="micro">Destiny will message you privately on Whop. Reply to her intake questions to get started.</p>
 </div>
 </section>
 <section class="flow" aria-labelledby="flow-title">
 <h2 id="flow-title">What happens next</h2>
 <ol class="steps">
-<li><span aria-hidden="true" class="num">01</span><div><h3>Reply to Destiny</h3><p>Tell her what you want to work toward, how you train now, what equipment you have, and what a typical week looks like, including your food and drink habits.</p></div></li>
-<li><span aria-hidden="true" class="num">02</span><div><h3>Get your first training plan</h3><p>Destiny will send your plan in Whop within two business days of receiving your completed intake. Your eight weeks begin on the date you sign up (56 days of access). Reply with your intake as soon as you can so we can get your training underway.</p></div></li>
-<li><span aria-hidden="true" class="num">03</span><div><h3>Check in each week</h3><p>Review your workouts, flag what got in the way, and choose one food or drink habit to work on. If you’d like form feedback, send one exercise clip with that week’s check-in. Destiny will give you a cue to try next time.</p></div></li>
+<li><span aria-hidden="true" class="num">01</span><div><h3>Complete your intake</h3><p>Reply to Destiny’s intake questions, including your everyday food and drink habits.</p></div></li>
+<li><span aria-hidden="true" class="num">02</span><div><h3>Get your first training plan</h3><p>Your plan arrives in Whop within two business days of completed intake. Your 56 days of access begin at signup, so complete your intake promptly.</p></div></li>
+<li><span aria-hidden="true" class="num">03</span><div><h3>Check in each week</h3><p>Share what you completed, any challenges, and one food or drink habit to work on. For form feedback, include one exercise clip with your check-in.</p></div></li>
 </ol>
 </section>
 <section class="flow milestones" aria-labelledby="milestones-title">
-<h2 id="milestones-title">Two points to look forward to</h2>
+<h2 id="milestones-title">Your coaching milestones</h2>
 <div class="milestone-grid">
 <article class="milestone"><p class="milestone-label">Week 4</p><h3>A private video review</h3><p>In place of that week’s written reply, Destiny will send you a short video covering what’s improved, what still needs work, and what she’s changing for the next four weeks.</p></article>
 <article class="milestone"><p class="milestone-label">Week 8</p><h3>Your next four weeks</h3><p>You’ll leave with a recap of your progress and a four-week training roadmap you can follow on your own.</p></article>
